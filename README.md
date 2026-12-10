@@ -41,16 +41,15 @@ Caso de prueba: 102 Aceite, costo 600, existencia 10, mínimo 4.
 3. Salida de 25 → error (supera la existencia).
 
 ## Capturas
-## Capturas
 
-![Captura 1](capturas/Screenshot%202026-12-10%20190023.png)
+![Captura 1](Capturas/Screenshot%202026-12-10%20190023.png)
 
-![Captura 2](capturas/Screenshot%202026-12-10%20190156.png)
+![Captura 2](Capturas/Screenshot%202026-12-10%20190156.png)
 
-![Captura 3](capturas/Screenshot%202026-12-10%20190218.png)
+![Captura 3](Capturas/Screenshot%202026-12-10%20190218.png)
 
-![Captura 4](capturas/Screenshot%202026-12-10%20190235.png)
+![Captura 4](Capturas/Screenshot%202026-12-10%20190235.png)
 
-![Captura 5](capturas/Screenshot%202026-12-10%20190315.png)
+![Captura 5](Capturas/Screenshot%202026-12-10%20190315.png)
 
-![Captura 6](capturas/Screenshot%202026-12-10%20190418.png)
+![Captura 6](Capturas/Screenshot%202026-12-10%20190418.png)
